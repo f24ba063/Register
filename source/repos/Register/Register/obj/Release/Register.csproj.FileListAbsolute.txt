@@ -1,0 +1,10 @@
+C:\Users\qurpe\source\repos\Register\Register\bin\Release\Register.exe.config
+C:\Users\qurpe\source\repos\Register\Register\bin\Release\Register.exe
+C:\Users\qurpe\source\repos\Register\Register\bin\Release\Register.pdb
+C:\Users\qurpe\source\repos\Register\Register\obj\Release\Register.csproj.AssemblyReference.cache
+C:\Users\qurpe\source\repos\Register\Register\obj\Release\Register.Properties.Resources.resources
+C:\Users\qurpe\source\repos\Register\Register\obj\Release\Register.Register.resources
+C:\Users\qurpe\source\repos\Register\Register\obj\Release\Register.csproj.GenerateResource.cache
+C:\Users\qurpe\source\repos\Register\Register\obj\Release\Register.csproj.CoreCompileInputs.cache
+C:\Users\qurpe\source\repos\Register\Register\obj\Release\Register.exe
+C:\Users\qurpe\source\repos\Register\Register\obj\Release\Register.pdb
